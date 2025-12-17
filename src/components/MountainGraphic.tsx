@@ -3,42 +3,45 @@ import { Code2 } from "lucide-react";
 const MountainGraphic = () => {
   return (
     <section className="bg-secondary relative overflow-hidden">
-      {/* Mountain/Triangle Pattern */}
+      {/* Irregular Mountain Silhouette */}
       <svg 
-        viewBox="0 0 1200 200" 
-        className="w-full h-32 md:h-48"
+        viewBox="0 0 1440 220" 
+        className="w-full h-36 md:h-52"
         preserveAspectRatio="none"
       >
-        <defs>
-          <linearGradient id="mountainGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stopColor="hsl(72 100% 50%)" />
-            <stop offset="100%" stopColor="hsl(72 100% 50%)" />
-          </linearGradient>
-        </defs>
-        
-        {/* Multiple triangular peaks */}
-        <polygon 
-          points="0,200 100,80 200,200" 
-          fill="hsl(72 100% 50%)"
-        />
-        <polygon 
-          points="150,200 280,60 410,200" 
-          fill="hsl(72 100% 50%)"
-        />
-        <polygon 
-          points="350,200 500,40 650,200" 
-          fill="hsl(72 100% 50%)"
-        />
-        <polygon 
-          points="580,200 720,70 860,200" 
-          fill="hsl(72 100% 50%)"
-        />
-        <polygon 
-          points="780,200 920,50 1060,200" 
-          fill="hsl(72 100% 50%)"
-        />
-        <polygon 
-          points="980,200 1100,80 1200,200" 
+        {/* Organic irregular mountain peaks - sharp, uneven, natural */}
+        <path 
+          d="M0,220 
+             L0,180 
+             L45,160 
+             L80,185 
+             L120,110 
+             L160,145 
+             L200,95 
+             L240,130 
+             L300,55 
+             L350,100 
+             L400,70 
+             L450,120 
+             L520,35 
+             L580,85 
+             L640,45 
+             L700,90 
+             L750,60 
+             L820,25 
+             L880,75 
+             L940,40 
+             L1000,95 
+             L1060,50 
+             L1120,80 
+             L1180,30 
+             L1240,70 
+             L1300,45 
+             L1360,90 
+             L1400,55 
+             L1440,75 
+             L1440,220 
+             Z" 
           fill="hsl(72 100% 50%)"
         />
       </svg>
