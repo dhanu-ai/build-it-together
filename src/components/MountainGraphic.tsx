@@ -2,45 +2,39 @@ import { Code2 } from "lucide-react";
 
 const MountainGraphic = () => {
   return (
-    <section className="bg-secondary relative overflow-hidden">
-      {/* Irregular Mountain Silhouette */}
+    <section className="bg-secondary relative overflow-visible">
+      {/* Sharp Irregular Zigzag Pattern - Yellow peaks into white */}
       <svg 
-        viewBox="0 0 1440 220" 
-        className="w-full h-36 md:h-52"
+        viewBox="0 0 1440 140" 
+        className="w-full h-28 md:h-36"
         preserveAspectRatio="none"
       >
-        {/* Organic irregular mountain peaks - sharp, uneven, natural */}
         <path 
-          d="M0,220 
-             L0,180 
-             L45,160 
-             L80,185 
-             L120,110 
-             L160,145 
-             L200,95 
-             L240,130 
-             L300,55 
-             L350,100 
-             L400,70 
-             L450,120 
-             L520,35 
-             L580,85 
-             L640,45 
-             L700,90 
-             L750,60 
-             L820,25 
-             L880,75 
-             L940,40 
-             L1000,95 
-             L1060,50 
-             L1120,80 
-             L1180,30 
-             L1240,70 
-             L1300,45 
-             L1360,90 
-             L1400,55 
-             L1440,75 
-             L1440,220 
+          d="M0,140 
+             L0,140 
+             L70,80 
+             L110,140 
+             L150,100 
+             L200,140 
+             L280,25 
+             L340,140 
+             L400,85 
+             L450,140 
+             L540,15 
+             L610,140 
+             L680,70 
+             L740,140 
+             L830,30 
+             L900,140 
+             L970,60 
+             L1030,140 
+             L1120,20 
+             L1180,140 
+             L1250,55 
+             L1310,140 
+             L1380,45 
+             L1440,100 
+             L1440,140 
              Z" 
           fill="hsl(72 100% 50%)"
         />
